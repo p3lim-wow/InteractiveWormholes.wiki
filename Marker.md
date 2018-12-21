@@ -1,7 +1,3 @@
-TODO
-
-***
-
 ### Marker:Pin(_mapID, x, y, showContinent, showWorld_)
 
 Adds the Marker to the world map.

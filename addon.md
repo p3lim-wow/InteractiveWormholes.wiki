@@ -1,7 +1,3 @@
-TODO
-
-***
-
 ### addon:Add(callback)
 
 Adds a new callback that will be triggered when interacting with an NPC that has gossip options.
