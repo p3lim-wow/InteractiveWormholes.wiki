@@ -38,6 +38,6 @@ addon:Add(function(self)
 end)
 ```
 
-Feel free to browse the existing modules for inspiration and typical logic handling.
+Feel free to browse the [existing modules](https://github.com/p3lim-wow/InteractiveWormholes/tree/master/modules) for inspiration and typical logic handling.
 
 For more documentation on the provided methods and functions, see [addon](addon) and [Marker](Marker).
