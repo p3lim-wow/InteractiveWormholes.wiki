@@ -1,0 +1,63 @@
+TODO
+
+***
+
+### addon:Add(callback)
+
+Adds a new callback that will be triggered when interacting with an NPC that has gossip options.
+
+This is merely the event `GOSSIP_SHOW` with some pre-processing.
+
+* `callback` - function that will be called when interacting with a gossip NPC _(function)_
+   * signature:
+      * `self` - the [addon](Addon) namespace
+
+***
+
+### addon:Remove(callback)
+
+Adds a new callback that will be triggered when ending the interaction with an NPC that has gossip options.
+
+This is merely the event `GOSSIP_CLOSED` with some pre-processing.
+
+* `callback` - function that will be called when ending interaction with a gossip NPC _(function)_
+   * signature:
+      * `self` - the [addon](Addon) namespace
+
+***
+
+### addon:NewMarker()
+
+Creates and returns a new [Marker](Marker).
+
+***
+
+### addon:SetMapID(mapID)
+
+Opens up the world map to the desired zone by map ID.
+
+* `mapID` - the map ID of the zone to display _(integer)_
+
+***
+
+### addon:GetNPCID()
+
+Returns the currently interacted NPC's ID.
+
+***
+
+### addon:GetLines()
+
+Returns a key/value pair table of all gossip options the currently interacted NPC has to offer.
+
+The _key_ is the gossip option's index (used for [Marker:SetID()](Marker#setid)).  
+The _value_ is the gossip option's raw text.
+
+***
+
+### addon:SelectGossipLine(_text_)
+
+An alternative to [SelectGossipOption]() that selects the line by text instead of index.  
+Returns true/false if the option exists and was clicked.
+
+* `text` - The full text of a line.
