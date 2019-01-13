@@ -42,6 +42,14 @@ Returns the currently interacted NPC's ID.
 
 ***
 
+### addon:GetMapName(_mapID_)
+
+Returns the localized name for the given map by ID.
+
+Just a shorthand for HereBeDragons' `GetLocalizedMap` method.
+
+***
+
 ### addon:GetLines()
 
 Returns a key/value pair table of all gossip options the currently interacted NPC has to offer.
