@@ -1,4 +1,4 @@
-### addon:Add(callback)
+### addon:Add(_callback_)
 
 Adds a new callback that will be triggered when interacting with an NPC that has gossip options.
 
@@ -10,7 +10,7 @@ This is merely the event `GOSSIP_SHOW` with some pre-processing.
 
 ***
 
-### addon:Remove(callback)
+### addon:Remove(_callback_)
 
 Adds a new callback that will be triggered when ending the interaction with an NPC that has gossip options.
 
@@ -28,7 +28,7 @@ Creates and returns a new [Marker](Marker).
 
 ***
 
-### addon:SetMapID(mapID)
+### addon:SetMapID(_mapID_)
 
 Opens up the world map to the desired zone by map ID.
 
@@ -47,6 +47,8 @@ Returns the currently interacted NPC's ID.
 Returns the localized name for the given map by ID.
 
 Just a shorthand for HereBeDragons' `GetLocalizedMap` method.
+
+* `mapID` - the map ID of the zone to display _(integer)_
 
 ***
 
