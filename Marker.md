@@ -86,6 +86,24 @@ Disables the bouncing arrow above the Marker.
 
 ***
 
+### Marker:Disable()
+
+Disables the Marker and desatures its texture/atlas.
+
+***
+
+### Marker:Enable()
+
+Enables the Marker and re-saturates its texture/atlas.
+
+***
+
+### Marker:IsEnabled()
+
+Returns `true` or `false` whether the Marker is enabled or not.
+
+***
+
 ### Marker:SetID(_id_)
 
 Sets the ID of the Marker, used to select the gossip option when the Marker is clicked.  
