@@ -23,7 +23,7 @@ addon:Add(function(self)
 				local Marker = self:NewMarker()
 				Marker:SetID(index)
 
-				-- give the marker an icon, we're exclusively using aliases in this addon
+				-- give the marker an icon, we're exclusively using atlases in this addon
 				Marker:SetNormalAtlas('Taxi_Frame_Gray')
 				Marker:SetHighlightAtlas('Taxi_Frame_Yellow')
 
