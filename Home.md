@@ -1,6 +1,7 @@
 This is the contributor's guide/notes for Interactive Wormholes.
 
-If you intend to create a new module, please create the file in the `modules` directory, and add the Lua file to the `modules/modules.xml` file for it to be loaded.
+If you intend to create a new module, please fork the addon and create a new Pull Request when you're ready for it to be reviewed.  
+Start by creating a file in the `modules` directory, and add the Lua file to the `modules/modules.xml` file for it to be loaded.
 
 The general format of the module is as follows:
 
