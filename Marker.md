@@ -1,4 +1,4 @@
-### Marker:Pin(_mapID, x, y, showContinent, showWorld_)
+### Marker:Pin(_mapID, x, y[, showContinent][, showWorld]_)
 
 Adds the Marker to the world map.
 
@@ -6,7 +6,9 @@ Adds the Marker to the world map.
 * `x`             - the x-axis coordinate to place the Marker _(float)_
 * `y`             - the y-axis coordinate to place the Marker _(float)_
 * `showContinent` - show the Marker on the relative Continent for the zone _(boolean)_
+   * _optional, defaults to `false`_
 * `showWorld`     - show the Marker on the World map _(boolean)_
+   * _optional, defaults to `false`_
 
 ***
 
@@ -46,16 +48,17 @@ Sets the normal atlas texture displayed on the Marker.
 
 ***
 
-### Marker:SetHighlightAtlas(_atlas, add_)
+### Marker:SetHighlightAtlas(_atlas[, add]_)
 
 Sets the atlas texture displayed when hovering the the Marker.
 
 * `atlas` - Any valid atlas name _(string)_
 * `add`   - Wether to use addative blending or not _(boolean)_
+   * _optional, defaults to `false`_
 
 ***
 
-### Marker:SetSize(_width, height_)
+### Marker:SetSize(_width[, height]_)
 
 Sets the size of the Marker.
 
