@@ -22,6 +22,12 @@ This is merely the event `GOSSIP_CLOSED` with some pre-processing.
 
 ***
 
+### addon:RemoveAll()
+
+Removes all markers on the map.
+
+***
+
 ### addon:NewMarker()
 
 Creates and returns a new [Marker](Marker).
@@ -67,3 +73,11 @@ An alternative to [SelectGossipOption]() that selects the line by text instead o
 Returns true/false if the option exists and was clicked.
 
 * `text` - Full or partial text of a gossip line.
+
+***
+
+### addon:SelectGossipIndex(_index_)
+
+A wrapper for [SelectGossipOption]().
+
+* `index` - Index of a gossip option.
