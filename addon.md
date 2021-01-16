@@ -43,6 +43,12 @@ Opens up the world map to the desired zone by map ID.
 
 ***
 
+### addon:IsActive()
+
+Returns `true`/`false` if the map is rendering markers.
+
+***
+
 ### addon:GetNPCID()
 
 Returns the currently interacted NPC's ID.
@@ -65,6 +71,12 @@ Returns a key/value pair table of all gossip options the currently interacted NP
 
 The _key_ is the gossip option's index (used for [Marker:SetID()](Marker#setid)).  
 The _value_ is the gossip option's raw text.
+
+***
+
+### addon:GetNumLines()
+
+Returns the number of gossip options the currently interacted NPC has to offer.  
 
 ***
 
