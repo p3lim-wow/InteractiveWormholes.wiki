@@ -74,12 +74,19 @@ Calling this method will show a quest indicator on the Marker.
 
 ***
 
-### Marker:SetSource(_Marker_)
+### Marker:SetSource(_Marker_, _showRoute_)
 
 Sets the source Marker used to draw lines _from_.  
 This is typically used for taxi-esque markers.
 
 * `Marker` - The parent Marker to treat as a source _(Marker)_
+* `showRoute` - Draw lines through all the source's sources
+
+***
+
+### Marker:GetSource()
+
+Returns the source Marker, if any.
 
 ***
 

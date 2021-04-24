@@ -43,6 +43,12 @@ Opens up the world map to the desired zone by map ID.
 
 ***
 
+### addon:GetMapID()
+
+Returns the map ID of the zone that should be displayed, if any.
+
+***
+
 ### addon:IsActive()
 
 Returns `true`/`false` if the map is rendering markers.
