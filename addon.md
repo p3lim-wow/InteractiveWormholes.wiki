@@ -1,13 +1,19 @@
-### addon:Add(_callback_)
+### addon:Add(_showCallback_, _markerCallback_)
 
-Adds a new callback that will be triggered when interacting with an NPC that has gossip options.  
-The callback *must* return positively (`true`) whenever the map should be shown.
+Adds callbacks that will be triggered when interacting with an NPC that has gossip options.  
+The _`showCondition`_ must return true for when the addon should activate its logic.  
+The _`moduleCallback`_ will be run to when the map is shown while the show condition is true.
 
 This is merely the event `GOSSIP_SHOW` with some pre-processing.
 
-* `callback` - function that will be called when interacting with a gossip NPC _(function)_
+* `showCondition`
    * signature:
-      * `self` - the [addon](Addon) namespace
+      * `self`  - the [addon](Addon) namespace
+      * `npcID` - ID of the interacting object (e.g. NPC)
+* `moduleCallback`
+   * signature:
+      * `self`  - the [addon](Addon) namespace
+      * `npcID` - ID of the interacting object (e.g. NPC)
 
 ***
 
